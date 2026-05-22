@@ -2,13 +2,13 @@
 
 A workspace for experimenting with Claude Code.
 
-## Whats inside
+## What's inside
 
 - `.claude/` — Claude Code configuration and settings
 
-## Geting started
+## Getting started
 
-Clone this repo and open it in your terminal. Claude Code will pick up the settings automaticaly.
+Clone this repo and open it in your terminal. Claude Code will pick up the settings automatically.
 
 ## Usage
 
